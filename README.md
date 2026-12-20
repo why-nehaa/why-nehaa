@@ -4,10 +4,10 @@
 <tr>
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · why-nehaa</sub></p>
-<h1>neha kumari</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>coding</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<h1>Neha Kumari</h1>
+<h2>Frontend or Full-Stack Engineer</h2>
+<p>Coding</p>
+<p><strong>● Building and Sharing work in public</strong></p>
 
 <p><a href="https://github.com/why-nehaa">GitHub</a></p>
 </td>
