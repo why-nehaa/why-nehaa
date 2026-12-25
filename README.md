@@ -7,7 +7,7 @@
 <h1>Neha Kumari</h1>
 <h2>Frontend or Full-Stack Engineer</h2>
 <p>Coding</p>
-<p><strong>● Building and Sharing work in public</strong></p>
+<p><strong>● Building and Sharing work in Public</strong></p>
 
 <p><a href="https://github.com/why-nehaa">GitHub</a></p>
 </td>
@@ -22,8 +22,8 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or Full-stack engineer · JavaScript · Java · CSS</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>17 repositories · 3 stars</p></td>
+<td width="33%" valign="top"><h3>Role Fit</h3><p>Frontend or Full-Stack Engineer · JavaScript · Java · CSS</p></td>
+<td width="33%" valign="top"><h3>Public Proof</h3><p>17 repositories · 3 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>42 contributions · 16 active days</p></td>
 </tr>
 </table>
@@ -62,7 +62,7 @@
 <h3><a href="https://github.com/why-nehaa/why_nehaa">why_nehaa</a></h3>
 <p>A selected public project.</p>
 <p><sub>⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/why-nehaa/why_nehaa">Read the repository →</a></p>
+<p><a href="https://github.com/why-nehaa/why_nehaa">Read the Repository →</a></p>
 </td>
 </tr>
 </table>
@@ -71,7 +71,7 @@
 <tr>
 <td width="33%" valign="top"><h3><a href="https://github.com/why-nehaa/Java-Codes">Java-Codes</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 1</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/why-nehaa/Python-Codes">Python-Codes</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/why-nehaa/MYPORTFOLIO">MYPORTFOLIO</a></h3><p>Personal portfolio website showcasing my skills, projects, and journey as a 2nd-year B.Tech CSE student. Built with React.js, JavaScript, HTML, and CS </p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/why-nehaa/MYPORTFOLIO">MYPORTFOLIO</a></h3><p>Personal portfolio website showcasing my skills, projects, and journey as a 2nd-year B.Tech CSE student. Built with React.js, JavaScript, HTML, and CSS </p><p><sub>JavaScript · ⭐ 0</sub></p></td>
 </tr>
 </table>
 
@@ -94,7 +94,7 @@
 </tr>
 </table>
 
-<h2>Consistency signal</h2>
+<h2>Consistency Signal</h2>
 
 <p align="center">
 <picture>
