@@ -12,7 +12,7 @@
 <p><a href="https://github.com/why-nehaa">GitHub</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/115403937?v=4" width="180" alt="neha kumari GitHub avatar" />
+<img src="https://avatars.githubusercontent.com/u/115403937?v=4" width="180" alt="Neha Kumari GitHub Avatar" />
 </td>
 </tr>
 </table>
@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · Java · CSS</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or Full-stack engineer · JavaScript · Java · CSS</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>17 repositories · 3 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>42 contributions · 16 active days</p></td>
 </tr>
@@ -30,7 +30,7 @@
 
 <p><sub>coding</sub></p>
 
-<h2>Proof at a glance</h2>
+<h2>Proof at a Glance</h2>
 
 <table width="100%">
 <tr>
@@ -48,7 +48,7 @@
 </picture>
 </p>
 
-<h2>Selected work</h2>
+<h2>Selected Work</h2>
 
 <table width="100%">
 <tr>
@@ -71,11 +71,11 @@
 <tr>
 <td width="33%" valign="top"><h3><a href="https://github.com/why-nehaa/Java-Codes">Java-Codes</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 1</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/why-nehaa/Python-Codes">Python-Codes</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/why-nehaa/MYPORTFOLIO">MYPORTFOLIO</a></h3><p>Personal portfolio website showcasing my skills, projects, and journey as a 2nd-year B.Tech CSE student. Built with React.js, JavaScript, HTML, and CS</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/why-nehaa/MYPORTFOLIO">MYPORTFOLIO</a></h3><p>Personal portfolio website showcasing my skills, projects, and journey as a 2nd-year B.Tech CSE student. Built with React.js, JavaScript, HTML, and CS </p><p><sub>JavaScript · ⭐ 0</sub></p></td>
 </tr>
 </table>
 
-<h2>Technical toolkit</h2>
+<h2>Technical Toolkit</h2>
 
 <p align="center">
 <picture>
